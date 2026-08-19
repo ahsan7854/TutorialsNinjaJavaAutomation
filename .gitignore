@@ -1,0 +1,19 @@
+# Maven build target
+target/
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.classpath
+.project/
+.vscode/
+
+# Environment configs & temporary logs/reports/screenshots
+logs/
+screenshots/
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
